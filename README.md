@@ -4,7 +4,7 @@ A guide to the Daload Design Skills suite and a real redesign made with it.
 
 Daload Design is a modular Agent Skills suite for software product design. Each skill is a self-contained `SKILL.md` package that a compatible AI agent loads when a task matches its description. Use the `product-design` router for broad work, or a focused skill for a specific step.
 
-The skill files are distributed separately through [Agensi](https://www.agensi.io/) and are not part of this repository. This repo contains the guide and the comparison below.
+The skill files are distributed separately through [Agensi](https://www.agensi.io/skills/daload-design-skills) and are not part of this repository. This repo contains the guide and the comparison below.
 
 ---
 
@@ -94,7 +94,7 @@ The end result is live at [daload.eu](https://www.daload.eu).
 
 ## Where to get the skills
 
-The full Daload Design Skills suite is sold separately on [Agensi](https://www.agensi.io/). The skill files, prompts and reference material are not included in this repository.
+The full Daload Design Skills suite is sold separately on [Agensi](https://www.agensi.io/skills/daload-design-skills). The skill files, prompts and reference material are not included in this repository.
 
 ## License
 
